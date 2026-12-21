@@ -14,3 +14,5 @@ Or browse all releases & checksums on the **[Releases page](https://github.com/A
 - Free BYOK AI presets (**Groq**, **Google Gemini**, **OpenAI**, **OpenRouter**)
 
 > **Note:** This repository hosts official compiled releases only. For issues or feedback, please open an issue in this repository.
+
+![PodclipX Studio Dashboard](screenshot-studio.png)
