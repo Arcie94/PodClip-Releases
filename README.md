@@ -24,7 +24,7 @@ AI-powered short-form video clipper untuk Windows 10/11 (64-bit). Ubah podcast &
 - **Internet:** Diperlukan untuk instalasi, unduh YouTube & koneksi API AI (Groq / Gemini / OpenAI / OpenRouter)
 
 ### Cara Install & Menjalankan
-1. Download dan jalankan **`PodclipX_Studio_v0.1.0_Online_Setup.exe`** (~2 MB).
+1. Download dan jalankan **`PodclipX_Studio_v0.1.1_Online_Setup.exe`** (~2 MB).
 2. Installer otomatis mendeteksi GPU NVIDIA di PC Anda dan mengunduh paket yang sesuai (terverifikasi SHA-256):
    - **Full (NVIDIA GPU + CPU):** ~1.22 GB download (~2.0 GB disk)
    - **Lite (CPU Only):** ~570 MB download (~780 MB disk)
