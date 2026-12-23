@@ -6,7 +6,7 @@
 
 ## Download (Windows 10/11 64-bit)
 
-**[Download PodclipX Studio Online Installer (v0.1.2 — 2 MB)](https://github.com/Arcie94/PodClip-Releases/releases/latest/download/PodclipX_Studio_v0.1.3_Online_Setup.exe)**
+**[Download PodclipX Studio Online Installer (v0.1.3 — 2 MB)](https://github.com/Arcie94/PodClip-Releases/releases/latest/download/PodclipX_Studio_v0.1.3_Online_Setup.exe)**
 
 - All releases & SHA-256 checksums: **[Releases Page](https://github.com/Arcie94/PodClip-Releases/releases)**
 - Support PodclipX & Supporter Key (QRIS): **[viralin.cc/podclipx](https://viralin.cc/podclipx)**
