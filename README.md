@@ -6,7 +6,7 @@
 
 ## Download (Windows 10/11 64-bit)
 
-**[Download PodclipX Studio Online Installer (v0.2.0 – 2 MB)](https://github.com/Arcie94/PodClip-Releases/releases/download/v0.2.0/PodclipX_Studio_v0.2.0_Online_Setup.exe)**
+**[Download PodclipX Studio Online Installer (v0.3.0 – 2 MB)](https://github.com/Arcie94/PodClip-Releases/releases/download/v0.3.0/PodclipX_Studio_v0.3.0_Online_Setup.exe)**
 
 - All releases & SHA-256 checksums: **[Releases Page](https://github.com/Arcie94/PodClip-Releases/releases)**
 - Support PodclipX & Supporter Key (QRIS): **[viralin.cc/podclipx](https://viralin.cc/podclipx)**
@@ -26,7 +26,7 @@ Aplikasi desktop pemotong video pendek berbasis AI untuk Windows 10/11 (64-bit).
 - **Internet:** Diperlukan untuk instalasi, unduh YouTube, verifikasi lisensi, dan koneksi API AI (Groq / Gemini / OpenAI / OpenRouter)
 
 ### Cara Install & Menjalankan
-1. Unduh dan jalankan **`PodclipX_Studio_v0.2.0_Online_Setup.exe`** (~2 MB).
+1. Unduh dan jalankan PodclipX_Studio (~2 MB).
 2. Installer otomatis mendeteksi GPU NVIDIA di PC Anda dan mengunduh paket yang sesuai (terverifikasi SHA-256):
    - **Full (NVIDIA GPU + CPU):** ~1,25 GB download (~2,0 GB disk)
    - **Lite (CPU Only):** ~570 MB download (~780 MB disk)
@@ -81,7 +81,7 @@ AI-powered short-form video clipper for Windows 10/11 (64-bit). Turn long podcas
 - **Internet:** Required for installation, YouTube downloads, license verification, and AI API connection (Groq / Gemini / OpenAI / OpenRouter)
 
 ### How to Install & Run
-1. Download and run **`PodclipX_Studio_v0.2.0_Online_Setup.exe`** (~2 MB).
+1. Download and run PodclipX_Studio(~2 MB).
 2. The installer automatically detects whether your PC has an NVIDIA GPU and downloads the matching package (SHA-256 verified):
    - **Full (NVIDIA GPU + CPU):** ~1.25 GB download (~2.0 GB disk)
    - **Lite (CPU Only):** ~570 MB download (~780 MB disk)
