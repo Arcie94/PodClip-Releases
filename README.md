@@ -2,7 +2,11 @@
 
 [Bahasa Indonesia](#bahasa-indonesia) · [English](#english)
 
-![PodclipX Studio Dashboard](screenshot-studio.png)
+
+
+https://github.com/user-attachments/assets/9e4e4c3d-648d-46de-b328-66c596ebea55
+
+
 
 ## Download (Windows 10/11 64-bit)
 
