@@ -10,7 +10,7 @@
 
 ## Download (Windows 10/11 64-bit)
 
-[Download PodclipX Studio Online Installer (v0.4.2 — 2 MB)](https://github.com/Arcie94/PodClip-Releases/releases/download/v0.4.2/PodclipX_Studio_v0.4.2_Online_Setup.exe)
+[Download PodclipX Studio Online Installer (v0.4.3 — 2 MB)](https://github.com/Arcie94/PodClip-Releases/releases/download/v0.4.3/PodclipX_Studio_v0.4.3_Online_Setup.exe)
 
 - All releases & SHA-256 checksums: **[Releases Page](https://github.com/Arcie94/PodClip-Releases/releases)**
 - Support PodclipX & Supporter Key (QRIS): **[viralin.cc/podclipx](https://viralin.cc/podclipx)**
@@ -41,7 +41,7 @@ Aplikasi desktop pemotong video pendek berbasis AI untuk Windows 10/11 (64-bit).
 > Jika Windows menampilkan layar *"Windows protected your PC"* (karena installer belum memakai sertifikat Code Signing komersial), klik **More info**, lalu klik **Run anyway**.
 
 > **Troubleshooting Windows 11 (*"Windows cannot access the specified device, path or file"*):**
-> 1. Unduh installer versi terbaru (`v0.4.2`) langsung lewat browser ke folder `Downloads` di drive `C:\` (hindari download manager pihak ketiga atau drive eksternal/sekunder yang mengunci file).
+> 1. Unduh installer versi terbaru (`v0.4.3`) langsung lewat browser ke folder `Downloads` di drive `C:\` (hindari download manager pihak ketiga atau drive eksternal/sekunder yang mengunci file).
 > 2. Klik kanan file `.exe` → **Properties** → tab **General** bagian bawah → centang **Unblock** → klik **Apply** → **OK**, lalu jalankan ulang.
 > 3. Jika masih terblokir, buka **Windows Security → Virus & threat protection → Protection history** (atau menu *Quarantine* di antivirus pihak ketiga) → pilih **Allow / Restore** untuk installer PodclipX.
 > 4. Keutuhan file resmi selalu dapat diverifikasi menggunakan berkas `SHA256-CHECKSUMS.txt` di halaman Releases.
@@ -102,7 +102,7 @@ AI-powered short-form video clipper for Windows 10/11 (64-bit). Turn long podcas
 > If Windows shows *"Windows protected your PC"* (expected for unsigned builds), click **More info**, then click **Run anyway**.
 
 > **Windows 11 Troubleshooting (*"Windows cannot access the specified device, path or file"*):**
-> 1. Download the latest installer (`v0.4.2`) directly via your browser to `Downloads` on drive `C:\` (avoid third-party download managers or secondary/external drives that may lock the file).
+> 1. Download the latest installer (`v0.4.3`) directly via your browser to `Downloads` on drive `C:\` (avoid third-party download managers or secondary/external drives that may lock the file).
 > 2. Right-click the `.exe` → **Properties** → under the **General** tab check **Unblock** → click **Apply** → **OK**, then run again.
 > 3. If still blocked, open **Windows Security → Virus & threat protection → Protection history** (or your antivirus Quarantine) and select **Allow / Restore** for the PodclipX installer.
 > 4. You can always verify official installer integrity against `SHA256-CHECKSUMS.txt` on the Releases page.
