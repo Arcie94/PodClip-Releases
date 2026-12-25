@@ -4,7 +4,7 @@
 
 
 
-https://github.com/user-attachments/assets/9e4e4c3d-648d-46de-b328-66c596ebea55
+![PodclipX Studio Demo](podclipx-studio-demo.gif)
 
 
 
