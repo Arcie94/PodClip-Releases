@@ -120,4 +120,3 @@ AI-powered short-form video clipper for Windows 10/11 (64-bit). Turn long podcas
 ### Support & Bug Reports
 - Found a bug or have feedback? Please open an **Issue** in this repository.
 - See `licenses\NOTICE.txt` in the installation folder for third-party software notices.
-[Download PodclipX Studio Online Installer (v0.4.2 — 
