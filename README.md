@@ -6,7 +6,7 @@
 
 ## Download (Windows 10/11 64-bit)
 
-[Download PodclipX Studio Online Installer (v0.4.1 — 2 MB)](https://github.com/Arcie94/PodClip-Releases/releases/download/v0.4.1/PodclipX_Studio_v0.4.1_Online_Setup.exe)
+[Download PodclipX Studio Online Installer (v0.4.2 — 2 MB)](https://github.com/Arcie94/PodClip-Releases/releases/download/v0.4.2/PodclipX_Studio_v0.4.2_Online_Setup.exe)
 
 - All releases & SHA-256 checksums: **[Releases Page](https://github.com/Arcie94/PodClip-Releases/releases)**
 - Support PodclipX & Supporter Key (QRIS): **[viralin.cc/podclipx](https://viralin.cc/podclipx)**
@@ -120,3 +120,4 @@ AI-powered short-form video clipper for Windows 10/11 (64-bit). Turn long podcas
 ### Support & Bug Reports
 - Found a bug or have feedback? Please open an **Issue** in this repository.
 - See `licenses\NOTICE.txt` in the installation folder for third-party software notices.
+[Download PodclipX Studio Online Installer (v0.4.2 — 
