@@ -8,7 +8,7 @@
 [![Buy Me a Coffee](https://img.shields.io/badge/SUPPORT%20ME%20&%20DONATE-VIRALIN-f59e0b?style=for-the-badge)](https://viralin.cc/podclipx)
 
 > Alat kecil buatan kaum yang sat set, untuk peruntungan lebih baik.
-
+> Suka dengan proyek ini? Anda dapat mendukung pengembangan aplikasi ini melalui [Viralin | Podclip](https://viralin.cc/podclipx).
 
 ## Download (Windows 10/11 64-bit)
 
