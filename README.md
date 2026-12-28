@@ -2,7 +2,7 @@
 
 [Bahasa Indonesia](#bahasa-indonesia) · [English](#english)
 
-
+[![Buy Me a Coffee](https://img.shields.io/badge/BUY%20ME%20A%20COFFEE-VIRALIN-f59e0b?style=for-the-badge)](https://viralin.cc/podclipx)
 
 ![PodclipX Studio Demo](podclipx-studio-demo.gif)
 
