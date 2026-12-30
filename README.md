@@ -83,6 +83,9 @@ Catatan SmartScreen: installer belum ditandatangani, jadi Windows mungkin menamp
 4. Di **Provider Preset**, pilih **Google Gemini (Gratis · 2.5 Flash)**. Endpoint dan model terisi otomatis, tidak perlu diubah.
 5. Tempel API key di kolom **API Key**, klik **Check Endpoint**, tunggu sampai berhasil, lalu klik **Save Changes**.
 
+![Setting BYOK Google Gemini](podclipx-byok-gemini.gif)
+
+
 Selesai. AI Clipper, AI Motion Storyboard Director, dan Buat Motion AI sekarang memakai kuota gratis Gemini milikmu sendiri.
 
 Troubleshooting singkat:
@@ -171,6 +174,9 @@ SmartScreen note: the installer is unsigned, so Windows may warn you. Click **Mo
 3. Open PodclipX Studio. New users: on the onboarding screen pick **Use AI Assist (More Accurate) → Connect Free AI**. Existing users: click **SETTINGS** at the top right.
 4. Under **Provider Preset**, choose **Google Gemini (Free · 2.5 Flash)**. The endpoint and model fill in automatically, nothing to change.
 5. Paste the API key into the **API Key** field, click **Check Endpoint**, wait for success, then click **Save Changes**.
+
+![Setting BYOK Google Gemini](podclipx-byok-gemini.gif)
+
 
 Done. AI Clipper, the AI Motion Storyboard Director, and Generate AI Motion now run on your own free Gemini quota.
 
