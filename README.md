@@ -2,7 +2,7 @@
 
 [Bahasa Indonesia](#bahasa-indonesia) · [English](#english)
 
-![PodclipX Studio Demo](podclipx-studio-demo-v050.gif)
+![PodclipX Studio Demo](podclipx-studio-demo.gif)
 
 [![Buy Me a Coffee](https://img.shields.io/badge/SUPPORT%20ME%20&%20DONATE-VIRALIN-f59e0b?style=for-the-badge)](https://viralin.cc/podclipx) [![Support on Ko-fi](https://img.shields.io/badge/SUPPORT%20ME%20&%20DONATE-KO--FI-ff5e5b?style=for-the-badge)](https://ko-fi.com/arcie94)
 
@@ -12,6 +12,7 @@ PodclipX Studio adalah aplikasi Windows gratis buatan satu video editor Indonesi
 
 [![Download PodclipX Studio](https://img.shields.io/badge/DOWNLOAD%20NOW-PodclipX%20Studio%20(2.03%20MB)-DC2626?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Arcie94/PodClip-Releases/releases/latest)
 
+Pengguna v0.4.x cukup klik Update di dalam aplikasi, unduhannya hanya ±12,8 MB.
 - Semua rilis dan checksum SHA-256 ada di [halaman Releases](https://github.com/Arcie94/PodClip-Releases/releases).
 - Dukung dari Indonesia lewat QRIS: [viralin.cc/podclipx](https://viralin.cc/podclipx)
 - Dukung dari luar Indonesia lewat PayPal: [ko-fi.com/arcie94](https://ko-fi.com/arcie94)
@@ -60,6 +61,22 @@ Catatan SmartScreen: installer belum ditandatangani, jadi Windows mungkin menamp
 - **Groq** (cepat & gratis): https://console.groq.com/keys
 - **Google Gemini** (gratis): https://aistudio.google.com/apikey
 - OpenAI, OpenRouter, dan endpoint OpenAI-compatible lain (termasuk model lokal) juga didukung lewat dropdown Provider Preset.
+
+### Tutorial Pasang BYOK (Google Gemini Gratis)
+
+1. Buka https://aistudio.google.com/apikey dan login dengan akun Google biasa, tanpa kartu kredit.
+2. Klik **Create API key**, lalu salin key yang muncul (diawali `AIza...`). Jangan bagikan key ini ke publik. PodclipX menyimpannya lokal di PC kamu dalam kondisi terenkripsi.
+3. Buka PodclipX Studio. Pengguna baru: di layar onboarding pilih **Pakai Bantuan AI (Lebih Akurat) → Hubungkan AI Gratis**. Pengguna lama: klik **SETTINGS** di kanan atas.
+4. Di **Provider Preset**, pilih **Google Gemini (Gratis · 2.5 Flash)**. Endpoint dan model terisi otomatis, tidak perlu diubah.
+5. Tempel API key di kolom **API Key**, klik **Check Endpoint**, tunggu sampai berhasil, lalu klik **Save Changes**.
+
+Selesai. AI Clipper, AI Motion Storyboard Director, dan Buat Motion AI sekarang memakai kuota gratis Gemini milikmu sendiri.
+
+Troubleshooting singkat:
+- **Check Endpoint gagal / 401:** pastikan key tersalin utuh tanpa spasi di awal atau akhir.
+- **Rate limit 429:** paket gratis Gemini ada batas request per menit dan per hari. Tunggu 1–2 menit, atau pakai alternatif **Groq (Gratis & Cepat · Llama 3.3 70B)** dari https://console.groq.com/keys.
+- **Save Changes masih mati:** tekan **Check Endpoint** sampai sukses dulu.
+- **Tanpa API key:** kosongkan kolomnya, PodclipX tetap jalan dengan mode Heuristic Lokal.
 
 ### Mode Free & Studio Pro (Donasi)
 
@@ -120,6 +137,22 @@ SmartScreen note: the installer is unsigned, so Windows may warn you. Click **Mo
 - **Groq** (fast & free): https://console.groq.com/keys
 - **Google Gemini** (free): https://aistudio.google.com/apikey
 - OpenAI, OpenRouter, and other OpenAI-compatible endpoints (including local models) are supported via the Provider Preset dropdown.
+
+### BYOK Tutorial (Free Google Gemini)
+
+1. Open https://aistudio.google.com/apikey and sign in with a regular Google account, no credit card needed.
+2. Click **Create API key** and copy the key (it starts with `AIza...`). Never share this key publicly. PodclipX stores it locally on your PC, encrypted.
+3. Open PodclipX Studio. New users: on the onboarding screen pick **Use AI Assist (More Accurate) → Connect Free AI**. Existing users: click **SETTINGS** at the top right.
+4. Under **Provider Preset**, choose **Google Gemini (Free · 2.5 Flash)**. The endpoint and model fill in automatically, nothing to change.
+5. Paste the API key into the **API Key** field, click **Check Endpoint**, wait for success, then click **Save Changes**.
+
+Done. AI Clipper, the AI Motion Storyboard Director, and Generate AI Motion now run on your own free Gemini quota.
+
+Quick troubleshooting:
+- **Check Endpoint fails / 401:** make sure the key was copied whole, with no leading or trailing spaces.
+- **Rate limit 429:** the free Gemini tier limits requests per minute and per day. Wait 1–2 minutes, or use the **Groq (Free & Fast · Llama 3.3 70B)** alternative from https://console.groq.com/keys.
+- **Save Changes still disabled:** press **Check Endpoint** until it succeeds first.
+- **No API key:** leave the field empty and PodclipX still runs in Local Heuristic mode.
 
 ### Free Mode & Studio Pro (Donation)
 
