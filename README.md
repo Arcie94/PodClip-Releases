@@ -28,6 +28,11 @@ PodclipX Studio mengubah podcast dan video panjang jadi klip vertikal 9:16 siap 
 ### Yang Baru di v0.5.0
 
 - **Studio 3 kolom non-destruktif** — hasil klip tetap bisa diedit setelah export maupun saat dibuka lagi dari Library. Ubah subtitle, ganti motion, atur efek, lalu export ulang tanpa analisa ulang.
+
+**AUTO-EXPORT** — jalur sat-set: nyalakan toggle-nya, tombol berubah jadi PROCESS CLIPS (AI), dan PodclipX menganalisis lalu langsung render tanpa berhenti di preview. Draft-nya tetap bisa dibuka dan diedit lagi setelahnya.
+
+![AUTO-EXPORT](podclipx-auto-export.gif)
+
 - **Timeline NLE 5 track** — Captions, Motion, Video, Audio, SFX, bisa meluas jadi Motion 1–3 dan Audio 2. Keyframe ala After Effects dengan F9 Easy Ease, timecode presisi per frame, 10 tombol toolbar aktif.
 - **Mode Talking-Head Clean Cut** — buat yang rekam ngomong sendiri: jeda hening dan take gagal dibuang otomatis, lengkap dengan auto punch-in zoom mengikuti wajah dan overlay B-Roll.
 - **AI Clipper** — penerus Podcast Clipper: Viral Clips, Compile Mode, Auto-Highlight lokal tanpa LLM, Captions-Only, dan Game Lock.
@@ -120,6 +125,11 @@ PodclipX Studio turns long podcasts and videos into vertical 9:16 clips ready fo
 ### What's New in v0.5.0
 
 - **Non-destructive 3-column Studio** — clips stay editable after export and when reopened from the Library. Change subtitles, swap motion, tune effects, re-export without re-analyzing.
+
+**AUTO-EXPORT** — the fast lane: flip the toggle, the button becomes PROCESS CLIPS (AI), and PodclipX analyzes then renders straight away without stopping at preview. The draft stays editable afterwards.
+
+![AUTO-EXPORT](podclipx-auto-export.gif)
+
 - **5-track NLE timeline** — Captions, Motion, Video, Audio, SFX, expanding to Motion 1–3 and Audio 2. After Effects-style keyframes with F9 Easy Ease, frame-accurate timecode, 10 active toolbar tools.
 - **Talking-Head Clean Cut mode** — for solo recordings: silence and failed takes are removed automatically, with face-tracking punch-in zoom and B-Roll overlays.
 - **AI Clipper** — the successor to Podcast Clipper: Viral Clips, Compile Mode, local Auto-Highlight without an LLM, Captions-Only, and Game Lock.
