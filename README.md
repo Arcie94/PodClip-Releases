@@ -4,138 +4,135 @@
 
 ![PodclipX Studio Demo](podclipx-studio-demo.gif)
 
-
 [![Buy Me a Coffee](https://img.shields.io/badge/SUPPORT%20ME%20&%20DONATE-VIRALIN-f59e0b?style=for-the-badge)](https://viralin.cc/podclipx) [![Support on Ko-fi](https://img.shields.io/badge/SUPPORT%20ME%20&%20DONATE-KO--FI-ff5e5b?style=for-the-badge)](https://ko-fi.com/arcie94)
 
-> Alat kecil buatan kaum yang sat set, untuk peruntungan lebih baik.
-> Suka dengan proyek ini? Anda dapat mendukung pengembangan aplikasi ini melalui [Viralin | Podclip](https://viralin.cc/podclipx).
+PodclipX Studio adalah aplikasi Windows gratis buatan satu video editor Indonesia. Dulu hasil klip sekali export selesai dan tidak bisa diubah lagi. Sekarang hasil AI-nya hidup: caption, motion, efek, dan potongan bisa diedit lagi kapan pun, bahkan setelah export.
 
 ## Download (Windows 10/11 64-bit)
 
-[Download PodclipX Studio Online Installer (v0.4.3 — 2 MB)](https://github.com/Arcie94/PodClip-Releases/releases/download/v0.4.3/PodclipX_Studio_v0.4.3_Online_Setup.exe)
+- [**PodclipX Studio Online Installer v0.5.0 (2,03 MB)**](https://github.com/Arcie94/PodClip-Releases/releases/latest) — pengguna v0.4.x cukup klik Update di dalam aplikasi, unduhannya hanya ±12,8 MB.
+- Semua rilis dan checksum SHA-256 ada di [halaman Releases](https://github.com/Arcie94/PodClip-Releases/releases).
+- Dukung dari Indonesia lewat QRIS: [viralin.cc/podclipx](https://viralin.cc/podclipx)
+- Dukung dari luar Indonesia lewat PayPal: [ko-fi.com/arcie94](https://ko-fi.com/arcie94)
 
-- All releases & SHA-256 checksums: **[Releases Page](https://github.com/Arcie94/PodClip-Releases/releases)**
-- Support PodclipX & Supporter Key (QRIS, Indonesia): **[viralin.cc/podclipx](https://viralin.cc/podclipx)**
-- Support from outside Indonesia (PayPal): **[ko-fi.com/arcie94](https://ko-fi.com/arcie94)**
+Kalau aplikasinya benar-benar berguna, kasih **stars** di repo ini ya. Itu sangat membantu biar makin banyak yang nemu. 🙏
 
 ---
 
 ## Bahasa Indonesia
 
-Aplikasi desktop pemotong video pendek berbasis AI untuk Windows 10/11 (64-bit). Ubah podcast dan video YouTube panjang menjadi klip vertikal 9:16 siap unggah lengkap dengan subtitle karaoke, judul hook, dan auto-framing dinamis.
+PodclipX Studio mengubah podcast dan video panjang jadi klip vertikal 9:16 siap TikTok, Reels, dan Shorts. AI memilih momen terbaiknya, lalu kamu yang memolesnya di timeline 5 track seperti editor sungguhan. Render berjalan lokal di PC kamu, jadi mau render seratus kali pun tidak ada token yang kebakar. AI hanya dipakai untuk memilih momen dan menulis caption, itu pun bisa memakai API key gratisan atau model lokal.
+
+### Yang Baru di v0.5.0
+
+- **Studio 3 kolom non-destruktif** — hasil klip tetap bisa diedit setelah export maupun saat dibuka lagi dari Library. Ubah subtitle, ganti motion, atur efek, lalu export ulang tanpa analisa ulang.
+- **Timeline NLE 5 track** — Captions, Motion, Video, Audio, SFX, bisa meluas jadi Motion 1–3 dan Audio 2. Keyframe ala After Effects dengan F9 Easy Ease, timecode presisi per frame, 10 tombol toolbar aktif.
+- **Mode Talking-Head Clean Cut** — buat yang rekam ngomong sendiri: jeda hening dan take gagal dibuang otomatis, lengkap dengan auto punch-in zoom mengikuti wajah dan overlay B-Roll.
+- **AI Clipper** — penerus Podcast Clipper: Viral Clips, Compile Mode, Auto-Highlight lokal tanpa LLM, Captions-Only, dan Game Lock.
+- **66 template Visual Beat + 19 Style Packs** — galeri motion dengan live preview, generator motion AI tanpa GPU berat, dan Text Behind Subject.
+- **7 toggle VFX** — Zoom Punch, Camera Shake, Flash Hook, Film Grain, Vignette, Chromatic, Bloom.
+- **Sounds drawer** — browse, preview, dan pasang SFX langsung di track-nya, dengan ducking musik otomatis saat pembicara bicara.
+- **5-point quality check + Auto-Fix** — jeda, audio -14 LUFS, caption, visual, dan wajah dicek otomatis sebelum export.
+- **Export multi-format** — MP4 (NVENC/CPU), subtitle SRT, audio MP3 320 kbps, dan proyek multi-track untuk Adobe Premiere Pro serta DaVinci Resolve.
+- **Dwibahasa penuh** — Bahasa Indonesia dan English, bisa diganti kapan saja di Settings → Appearance → Language.
 
 ### Minimum Requirement
-- **OS:** Windows 10 / 11 (64-bit) + Microsoft Edge WebView2 Runtime *(otomatis diunduh dan dipasang oleh Online Installer jika belum ada)*
-- **CPU:** x64 4-core (Intel Core i5 / AMD Ryzen 5 atau setara)
-- **RAM:** Minimum 8 GB *(disarankan 16 GB untuk video >30 menit)*
-- **GPU:** Opsional, NVIDIA CUDA/NVENC (VRAM >= 4 GB, driver terbaru) untuk transkripsi dan render jauh lebih cepat; tanpa GPU NVIDIA otomatis memakai mode CPU
-- **Storage:** Minimum **3 GB** kosong (Lite CPU) / **5 GB** kosong (Full NVIDIA GPU)
-- **Internet:** Diperlukan untuk instalasi, unduh YouTube, verifikasi lisensi, dan koneksi API AI (Groq / Gemini / OpenAI / OpenRouter)
+
+- Windows 10/11 64-bit + Edge WebView2 Runtime (dipasang otomatis oleh Online Installer bila belum ada)
+- CPU x64 4-core (Core i5 / Ryzen 5 atau setara)
+- RAM 8 GB minimum, 16 GB disarankan untuk video di atas 30 menit
+- Opsional: GPU NVIDIA CUDA/NVENC VRAM ≥4 GB untuk transkripsi dan render jauh lebih cepat
+- Penyimpanan bebas 3 GB (Lite CPU) / 5 GB (Full NVIDIA GPU)
+- Internet untuk instalasi, unduh YouTube, verifikasi lisensi, dan koneksi API AI
 
 ### Cara Install & Menjalankan
-1. Unduh dan jalankan PodclipX_Studio (~2 MB).
-2. Installer otomatis mendeteksi GPU NVIDIA di PC Anda dan mengunduh paket yang sesuai (terverifikasi SHA-256):
-   - **Full (NVIDIA GPU + CPU):** ~1,25 GB download (~2,0 GB disk)
-   - **Lite (CPU Only):** ~570 MB download (~780 MB disk)
-3. Buka **PodclipX Studio** dari shortcut Desktop atau Start Menu.
-4. Saat pertama kali dibuka, jendela **SETTINGS** muncul otomatis. Pilih **Provider Preset** gratis (**Groq** atau **Google Gemini**), tempel API key Anda, klik **Check Endpoint**, lalu klik **Save Changes**.
 
-> **Windows SmartScreen (Pertama Kali Buka):**
-> Jika Windows menampilkan layar *"Windows protected your PC"* (karena installer belum memakai sertifikat Code Signing komersial), klik **More info**, lalu klik **Run anyway**.
+1. Unduh dan jalankan Online Installer ±2 MB.
+2. Installer mendeteksi GPU NVIDIA otomatis dan mengunduh paket yang cocok, terverifikasi SHA-256: Full (GPU+CPU) ±1,25 GB atau Lite (CPU saja) ±570 MB.
+3. Jalankan dari shortcut Desktop atau Start Menu.
+4. Saat pertama dibuka, Settings terbuka otomatis. Pilih Provider Preset gratis (Groq atau Google Gemini), tempel API key, klik Check Endpoint, lalu Save Changes. Atau pakai mode lokal tanpa API key.
 
-> **Troubleshooting Windows 11 (*"Windows cannot access the specified device, path or file"*):**
-> 1. Unduh installer versi terbaru (`v0.4.3`) langsung lewat browser ke folder `Downloads` di drive `C:\` (hindari download manager pihak ketiga atau drive eksternal/sekunder yang mengunci file).
-> 2. Klik kanan file `.exe` → **Properties** → tab **General** bagian bawah → centang **Unblock** → klik **Apply** → **OK**, lalu jalankan ulang.
-> 3. Jika masih terblokir, buka **Windows Security → Virus & threat protection → Protection history** (atau menu *Quarantine* di antivirus pihak ketiga) → pilih **Allow / Restore** untuk installer PodclipX.
-> 4. Keutuhan file resmi selalu dapat diverifikasi menggunakan berkas `SHA256-CHECKSUMS.txt` di halaman Releases.
+Catatan SmartScreen: installer belum ditandatangani, jadi Windows mungkin menampilkan peringatan. Klik **More info → Run anyway**.
 
 ### Mendapatkan API Key Gratis (BYOK)
-- **Groq** *(cepat & gratis)*: https://console.groq.com/keys
-- **Google Gemini** *(gratis)*: https://aistudio.google.com/apikey
-- **OpenAI / OpenRouter** juga didukung melalui dropdown **Provider Preset**.
 
-### Mode Free & Supporter Key (Donasi QRIS)
-- **Mode Free:** Render dasar 1 klip dan fitur **Creator Attribution (`YouTube Source Badge`)**.
-- **Buka Semua Fitur (Supporter Key):** Berdonasi sukarela mulai **Rp 20.000** melalui QRIS Midtrans di **[viralin.cc/podclipx](https://viralin.cc/podclipx)** (sekali bayar, aktif permanen, terkunci pada **1 motherboard**).
-- Tempel Supporter Key yang muncul di layar pada menu **SETTINGS -> Lisensi** di PodclipX Studio.
+- **Groq** (cepat & gratis): https://console.groq.com/keys
+- **Google Gemini** (gratis): https://aistudio.google.com/apikey
+- OpenAI, OpenRouter, dan endpoint OpenAI-compatible lain (termasuk model lokal) juga didukung lewat dropdown Provider Preset.
 
-### Update Aplikasi & YouTube Downloader
-- **Update Aplikasi 1-Klik:** Pengguna versi sebelumnya cukup klik tombol **Update** pada banner atas (atau **SETTINGS -> Cek Update**) untuk pembaruan delta ringan (~4,77 MB) tanpa mengunduh ulang model Whisper / FFmpeg / CUDA.
-- **Update YouTube Downloader:** Jika suatu saat unduh YouTube terkena `HTTP 403`, buka **SETTINGS** lalu klik **Update yt-dlp**.
+### Mode Free & Studio Pro (Donasi)
 
-### Catatan Hardware & Hasil Render
-- **PC dengan GPU NVIDIA:** otomatis memakai akselerasi CUDA (Whisper) + NVENC (Render).
-- **PC / Laptop tanpa GPU NVIDIA (Intel/AMD):** otomatis beralih ke mode CPU (`x264` + Whisper `-ng`).
-- Semua klip tersimpan di folder `.\Output\` (bisa diubah lewat tombol **UBAH**) dan **tidak akan dihapus** saat aplikasi di-uninstall.
+Mode Free bisa dipakai penuh untuk membuat klip. Studio Pro membuka fitur lanjutan lewat donasi sukarela satu kali:
 
-### Fitur Utama
-- Deteksi GPU NVIDIA otomatis (**Full CUDA + NVENC** vs **Lite CPU Only**)
-- Dynamic per-scene framing (`AUTO AI`, `FACE TRACK`, `SPLIT 9:16`, `BLUR FILL`)
-- Ekspor multiklip (`Top 2`, `Top 3`, `Top 5`, `Auto`), Mode Kompilasi, Teaser Hook 5 detik, dan Fokus Timestamp AI
-- Subtitle karaoke (ASS), 5 preset Hook Title Banner, Ghost Watermark kustom, Caption Editor, Batch Apply, dan Translate 8 bahasa
-- Update aplikasi 1-klik terverifikasi SHA-256
+- **Indonesia:** QRIS mulai Rp20.000 di [viralin.cc/podclipx](https://viralin.cc/podclipx)
+- **Luar Indonesia:** Ko-fi mulai $3 di [ko-fi.com/arcie94](https://ko-fi.com/arcie94)
+
+Supporter Key dikirim otomatis ke email kamu. Aktifkan di **Settings → Studio Pro License**, tempel key-nya, lalu klik **Activate**. Key berlaku permanen untuk 1 motherboard.
+
+### Update Aplikasi
+
+Klik banner Update di atas atau Settings → Cek Update. Update v0.5.0 untuk pengguna v0.4.x hanya ±12,8 MB, tanpa mengunduh ulang Whisper, FFmpeg, dan CUDA. Kalau unduhan YouTube kena HTTP 403, pakai Settings → Update yt-dlp.
 
 ### Dukungan & Laporan Bug
-- Jika menemukan bug atau kendala teknis, buka **Issue** di repositori ini.
-- Lihat file `licenses\NOTICE.txt` di folder instalasi untuk lisensi komponen pihak ketiga.
+
+Ada bug atau saran? Buka Issue di repo ini, atau kabari saya di Threads [@teddyayomi](https://www.threads.com/@teddyayomi). Lisensi komponen pihak ketiga ada di `licenses\NOTICE.txt` folder instalasi.
 
 ---
 
 ## English
 
-AI-powered short-form video clipper for Windows 10/11 (64-bit). Turn long podcasts and YouTube videos into ready-to-post 9:16 vertical clips with karaoke subtitles, viral hook titles, and dynamic auto-framing.
+PodclipX Studio turns long podcasts and videos into vertical 9:16 clips ready for TikTok, Reels, and Shorts. The AI picks the best moments, then you polish them on a 5-track timeline like a real editor. Rendering runs locally on your PC, so rendering a hundred times burns no tokens. The AI is only used to pick moments and write captions, and even that can run on a free API key or a local model.
+
+### What's New in v0.5.0
+
+- **Non-destructive 3-column Studio** — clips stay editable after export and when reopened from the Library. Change subtitles, swap motion, tune effects, re-export without re-analyzing.
+- **5-track NLE timeline** — Captions, Motion, Video, Audio, SFX, expanding to Motion 1–3 and Audio 2. After Effects-style keyframes with F9 Easy Ease, frame-accurate timecode, 10 active toolbar tools.
+- **Talking-Head Clean Cut mode** — for solo recordings: silence and failed takes are removed automatically, with face-tracking punch-in zoom and B-Roll overlays.
+- **AI Clipper** — the successor to Podcast Clipper: Viral Clips, Compile Mode, local Auto-Highlight without an LLM, Captions-Only, and Game Lock.
+- **66 Visual Beat templates + 19 Style Packs** — a motion gallery with live preview, an AI motion generator that needs no heavy GPU, and Text Behind Subject.
+- **7 VFX toggles** — Zoom Punch, Camera Shake, Flash Hook, Film Grain, Vignette, Chromatic, Bloom.
+- **Sounds drawer** — browse, preview, and place SFX on their own track, with automatic music ducking while someone speaks.
+- **5-point quality check + Auto-Fix** — pauses, -14 LUFS audio, captions, visuals, and face checked automatically before export.
+- **Multi-format export** — MP4 (NVENC/CPU), SRT subtitles, 320 kbps MP3 audio, and multi-track projects for Adobe Premiere Pro and DaVinci Resolve.
+- **Fully bilingual** — English and Bahasa Indonesia, switchable anytime in Settings → Appearance → Language.
 
 ### Minimum Requirements
-- **OS:** Windows 10 / 11 (64-bit) + Microsoft Edge WebView2 Runtime *(automatically downloaded and installed by the Online Installer if missing)*
-- **CPU:** x64 4-core (Intel Core i5 / AMD Ryzen 5 or equivalent)
-- **RAM:** Minimum 8 GB *(16 GB recommended for videos >30 minutes)*
-- **GPU:** Optional, NVIDIA CUDA/NVENC (>= 4 GB VRAM, latest driver) for much faster transcription and rendering; falls back automatically to CPU mode without an NVIDIA GPU
-- **Storage:** Minimum **3 GB** free (Lite CPU) / **5 GB** free (Full NVIDIA GPU)
-- **Internet:** Required for installation, YouTube downloads, license verification, and AI API connection (Groq / Gemini / OpenAI / OpenRouter)
+
+- Windows 10/11 64-bit + Edge WebView2 Runtime (installed automatically by the Online Installer if missing)
+- x64 4-core CPU (Core i5 / Ryzen 5 or equivalent)
+- 8 GB RAM minimum, 16 GB recommended for videos over 30 minutes
+- Optional: NVIDIA CUDA/NVENC GPU with ≥4 GB VRAM for much faster transcription and rendering
+- 3 GB free storage (Lite CPU) / 5 GB free (Full NVIDIA GPU)
+- Internet for installation, YouTube downloads, license verification, and AI API connections
 
 ### How to Install & Run
-1. Download and run PodclipX_Studio(~2 MB).
-2. The installer automatically detects whether your PC has an NVIDIA GPU and downloads the matching package (SHA-256 verified):
-   - **Full (NVIDIA GPU + CPU):** ~1.25 GB download (~2.0 GB disk)
-   - **Lite (CPU Only):** ~570 MB download (~780 MB disk)
-3. Launch **PodclipX Studio** from the Desktop or Start Menu shortcut.
-4. On first launch, the **SETTINGS** window opens automatically. Choose a free **Provider Preset** (**Groq** or **Google Gemini**), paste your API key, click **Check Endpoint**, then click **Save Changes**.
 
-> **Windows SmartScreen (First Launch):**
-> If Windows shows *"Windows protected your PC"* (expected for unsigned builds), click **More info**, then click **Run anyway**.
+1. Download and run the \~2 MB Online Installer.
+2. It auto-detects an NVIDIA GPU and downloads the matching SHA-256-verified package: Full (GPU+CPU) \~1.25 GB or Lite (CPU only) \~570 MB.
+3. Launch from the Desktop or Start Menu shortcut.
+4. On first launch, Settings opens automatically. Pick a free Provider Preset (Groq or Google Gemini), paste your API key, click Check Endpoint, then Save Changes. Or use local mode with no API key.
 
-> **Windows 11 Troubleshooting (*"Windows cannot access the specified device, path or file"*):**
-> 1. Download the latest installer (`v0.4.3`) directly via your browser to `Downloads` on drive `C:\` (avoid third-party download managers or secondary/external drives that may lock the file).
-> 2. Right-click the `.exe` → **Properties** → under the **General** tab check **Unblock** → click **Apply** → **OK**, then run again.
-> 3. If still blocked, open **Windows Security → Virus & threat protection → Protection history** (or your antivirus Quarantine) and select **Allow / Restore** for the PodclipX installer.
-> 4. You can always verify official installer integrity against `SHA256-CHECKSUMS.txt` on the Releases page.
+SmartScreen note: the installer is unsigned, so Windows may warn you. Click **More info → Run anyway**.
 
 ### Free API Keys (BYOK)
-- **Groq** *(fast & free)*: https://console.groq.com/keys
-- **Google Gemini** *(free)*: https://aistudio.google.com/apikey
-- **OpenAI / OpenRouter** are also supported via the **Provider Preset** dropdown.
 
-### Free Mode & Supporter Key (QRIS Donation)
-- **Free Mode:** Basic 1-clip render and **Creator Attribution (`YouTube Source Badge`)**.
-- **Unlock All Features (Supporter Key):** Make a one-time voluntary donation starting from **Rp 20.000** via Midtrans QRIS at **[viralin.cc/podclipx](https://viralin.cc/podclipx)** (permanent unlock, hardware-bound to **1 motherboard**).
-- Paste the issued Supporter Key in **SETTINGS -> Lisensi** inside PodclipX Studio.
+- **Groq** (fast & free): https://console.groq.com/keys
+- **Google Gemini** (free): https://aistudio.google.com/apikey
+- OpenAI, OpenRouter, and other OpenAI-compatible endpoints (including local models) are supported via the Provider Preset dropdown.
 
-### App Updates & YouTube Downloader
-- **1-Click App Update:** Existing users can click **Update** on the top banner (or **SETTINGS -> Cek Update**) for a lightweight delta update (~4.77 MB) without re-downloading Whisper / FFmpeg / CUDA runtimes.
-- **Updating YouTube Downloader:** If a YouTube download fails with `HTTP 403`, open **SETTINGS** and click **Update yt-dlp**.
+### Free Mode & Studio Pro (Donation)
 
-### Hardware & Rendered Output
-- **PCs with an NVIDIA GPU:** automatically uses CUDA (Whisper) + NVENC (Rendering).
-- **PCs / Laptops without an NVIDIA GPU (Intel/AMD):** automatically switches to CPU mode (`x264` + Whisper `-ng`).
-- All clips are saved in `.\Output\` (changeable via the **UBAH** button) and are **preserved** when uninstalling.
+Free mode is fully usable for making clips. Studio Pro unlocks advanced features with a one-time voluntary donation:
 
-### Key Features
-- Automatic NVIDIA GPU detection (**Full CUDA + NVENC** vs **Lite CPU Only**)
-- Dynamic per-scene framing (`AUTO AI`, `FACE TRACK`, `SPLIT 9:16`, `BLUR FILL`)
-- Multi-clip export (`Top 2`, `Top 3`, `Top 5`, `Auto`), Compilation Mode, 5s Teaser Hook, and AI Timestamp Focus
-- Karaoke subtitles (ASS), 5 Hook Title Banner presets, custom Ghost Watermark, Caption Editor, Batch Apply, and 8-language subtitle translation
-- SHA-256 verified 1-click delta updates
+- **Indonesia:** QRIS from Rp20,000 at [viralin.cc/podclipx](https://viralin.cc/podclipx)
+- **Outside Indonesia:** Ko-fi from $3 at [ko-fi.com/arcie94](https://ko-fi.com/arcie94)
+
+Your Supporter Key is emailed automatically. Activate it under **Settings → Studio Pro License**, paste the key, and click **Activate**. The key is permanent for 1 motherboard.
+
+### App Updates
+
+Click the Update banner at the top or Settings → Check Update. Updating from v0.4.x to v0.5.0 is only \~12.8 MB, with no re-download of Whisper, FFmpeg, or CUDA. If YouTube downloads hit HTTP 403, use Settings → Update yt-dlp.
 
 ### Support & Bug Reports
-- Found a bug or have feedback? Please open an **Issue** in this repository.
-- See `licenses\NOTICE.txt` in the installation folder for third-party software notices.
+
+Found a bug or have a suggestion? Open an Issue in this repository, or reach me on Threads [@teddyayomi](https://www.threads.com/@teddyayomi). Third-party component licenses are in `licenses\NOTICE.txt` in the install folder.
