@@ -1,6 +1,6 @@
 # PodclipX Studio — Official Releases
 
-[Bahasa Indonesia](#bahasa-indonesia) · [English](#english)
+[![Bahasa Indonesia](https://img.shields.io/badge/Bahasa-Indonesia-DC2626?style=for-the-badge)](#bahasa-indonesia) [![English](https://img.shields.io/badge/Language-English-1f2937?style=for-the-badge)](#english)
 
 ![PodclipX Studio Demo](podclipx-studio-demo.gif)
 
