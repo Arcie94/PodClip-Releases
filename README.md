@@ -10,7 +10,9 @@ PodclipX Studio adalah aplikasi Windows gratis buatan satu video editor Indonesi
 
 ## Download (Windows 10/11 64-bit)
 
-- [**PodclipX Studio Online Installer v0.5.0 (2,03 MB)**](https://github.com/Arcie94/PodClip-Releases/releases/latest) — pengguna v0.4.x cukup klik Update di dalam aplikasi, unduhannya hanya ±12,8 MB.
+[![Download PodclipX Studio v0.5.0](https://img.shields.io/badge/DOWNLOAD%20NOW-PodclipX%20Studio%20v0.5.0%20(2.03%20MB)-DC2626?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Arcie94/PodClip-Releases/releases/latest)
+
+Pengguna v0.4.x cukup klik Update di dalam aplikasi, unduhannya hanya ±12,8 MB.
 - Semua rilis dan checksum SHA-256 ada di [halaman Releases](https://github.com/Arcie94/PodClip-Releases/releases).
 - Dukung dari Indonesia lewat QRIS: [viralin.cc/podclipx](https://viralin.cc/podclipx)
 - Dukung dari luar Indonesia lewat PayPal: [ko-fi.com/arcie94](https://ko-fi.com/arcie94)
