@@ -37,6 +37,11 @@ PodclipX Studio mengubah podcast dan video panjang jadi klip vertikal 9:16 siap 
 ![Game Lock](podclipx-game-lock.gif)
 
 - **66 template Visual Beat + 19 Style Packs** — galeri motion dengan live preview, generator motion AI tanpa GPU berat, dan Text Behind Subject.
+
+**Galeri Templates 1-klik** — pilih satu Style Pack dan seluruh rasa visual klip berubah sekaligus: gaya caption, tema dan palet motion, preset VFX, transisi, sampai audio. Ada kategori, pencarian, favorit, tombol Undo Gaya Terakhir kalau kurang cocok, dan ekspor/impor resep gaya sebagai file JSON untuk dibagikan.
+
+![Galeri Templates](podclipx-templates.gif)
+
 - **7 toggle VFX** — Zoom Punch, Camera Shake, Flash Hook, Film Grain, Vignette, Chromatic, Bloom.
 - **Sounds drawer** — browse, preview, dan pasang SFX langsung di track-nya, dengan ducking musik otomatis saat pembicara bicara.
 - **5-point quality check + Auto-Fix** — jeda, audio -14 LUFS, caption, visual, dan wajah dicek otomatis sebelum export.
@@ -121,6 +126,11 @@ PodclipX Studio turns long podcasts and videos into vertical 9:16 clips ready fo
 ![Game Lock](podclipx-game-lock.gif)
 
 - **66 Visual Beat templates + 19 Style Packs** — a motion gallery with live preview, an AI motion generator that needs no heavy GPU, and Text Behind Subject.
+
+**1-click Templates gallery** — pick one Style Pack and the whole visual feel of the clip changes at once: caption style, motion theme and palette, VFX presets, transitions, even audio. Categories, search, favorites, an Undo Last Style button if it does not fit, and style recipe export/import as JSON to share.
+
+![Templates gallery](podclipx-templates.gif)
+
 - **7 VFX toggles** — Zoom Punch, Camera Shake, Flash Hook, Film Grain, Vignette, Chromatic, Bloom.
 - **Sounds drawer** — browse, preview, and place SFX on their own track, with automatic music ducking while someone speaks.
 - **5-point quality check + Auto-Fix** — pauses, -14 LUFS audio, captions, visuals, and face checked automatically before export.
