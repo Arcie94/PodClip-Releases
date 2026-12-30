@@ -5,7 +5,7 @@
 ![PodclipX Studio Demo](podclipx-studio-demo.gif)
 
 
-[![Buy Me a Coffee](https://img.shields.io/badge/SUPPORT%20ME%20&%20DONATE-VIRALIN-f59e0b?style=for-the-badge)](https://viralin.cc/podclipx)
+[![Buy Me a Coffee](https://img.shields.io/badge/SUPPORT%20ME%20&%20DONATE-VIRALIN-f59e0b?style=for-the-badge)](https://viralin.cc/podclipx) [![Support on Ko-fi](https://img.shields.io/badge/SUPPORT%20ME%20&%20DONATE-KO--FI-ff5e5b?style=for-the-badge)](https://ko-fi.com/arcie94)
 
 > Alat kecil buatan kaum yang sat set, untuk peruntungan lebih baik.
 > Suka dengan proyek ini? Anda dapat mendukung pengembangan aplikasi ini melalui [Viralin | Podclip](https://viralin.cc/podclipx).
@@ -15,7 +15,8 @@
 [Download PodclipX Studio Online Installer (v0.4.3 — 2 MB)](https://github.com/Arcie94/PodClip-Releases/releases/download/v0.4.3/PodclipX_Studio_v0.4.3_Online_Setup.exe)
 
 - All releases & SHA-256 checksums: **[Releases Page](https://github.com/Arcie94/PodClip-Releases/releases)**
-- Support PodclipX & Supporter Key (QRIS): **[viralin.cc/podclipx](https://viralin.cc/podclipx)**
+- Support PodclipX & Supporter Key (QRIS, Indonesia): **[viralin.cc/podclipx](https://viralin.cc/podclipx)**
+- Support from outside Indonesia (PayPal): **[ko-fi.com/arcie94](https://ko-fi.com/arcie94)**
 
 ---
 
