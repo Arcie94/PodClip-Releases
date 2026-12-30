@@ -35,6 +35,9 @@ PodclipX Studio mengubah podcast dan video panjang jadi klip vertikal 9:16 siap 
 - **7 toggle VFX** — Zoom Punch, Camera Shake, Flash Hook, Film Grain, Vignette, Chromatic, Bloom.
 - **Sounds drawer** — browse, preview, dan pasang SFX langsung di track-nya, dengan ducking musik otomatis saat pembicara bicara.
 - **5-point quality check + Auto-Fix** — jeda, audio -14 LUFS, caption, visual, dan wajah dicek otomatis sebelum export.
+
+![Caption style diganti live](podclipx-caption-edit.gif)
+
 - **Export multi-format** — MP4 (NVENC/CPU), subtitle SRT, audio MP3 320 kbps, dan proyek multi-track untuk Adobe Premiere Pro serta DaVinci Resolve.
 - **Dwibahasa penuh** — Bahasa Indonesia dan English, bisa diganti kapan saja di Settings → Appearance → Language.
 
@@ -111,6 +114,9 @@ PodclipX Studio turns long podcasts and videos into vertical 9:16 clips ready fo
 - **7 VFX toggles** — Zoom Punch, Camera Shake, Flash Hook, Film Grain, Vignette, Chromatic, Bloom.
 - **Sounds drawer** — browse, preview, and place SFX on their own track, with automatic music ducking while someone speaks.
 - **5-point quality check + Auto-Fix** — pauses, -14 LUFS audio, captions, visuals, and face checked automatically before export.
+
+![Caption style diganti live](podclipx-caption-edit.gif)
+
 - **Multi-format export** — MP4 (NVENC/CPU), SRT subtitles, 320 kbps MP3 audio, and multi-track projects for Adobe Premiere Pro and DaVinci Resolve.
 - **Fully bilingual** — English and Bahasa Indonesia, switchable anytime in Settings → Appearance → Language.
 
