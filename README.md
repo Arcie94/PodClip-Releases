@@ -31,6 +31,11 @@ PodclipX Studio mengubah podcast dan video panjang jadi klip vertikal 9:16 siap 
 - **Timeline NLE 5 track** — Captions, Motion, Video, Audio, SFX, bisa meluas jadi Motion 1–3 dan Audio 2. Keyframe ala After Effects dengan F9 Easy Ease, timecode presisi per frame, 10 tombol toolbar aktif.
 - **Mode Talking-Head Clean Cut** — buat yang rekam ngomong sendiri: jeda hening dan take gagal dibuang otomatis, lengkap dengan auto punch-in zoom mengikuti wajah dan overlay B-Roll.
 - **AI Clipper** — penerus Podcast Clipper: Viral Clips, Compile Mode, Auto-Highlight lokal tanpa LLM, Captions-Only, dan Game Lock.
+
+**Game Lock** — layout khusus livestream dan gaming 16:9 jadi klip vertikal 9:16 tanpa memotong wajah streamer maupun aksi game. Kotak facecam merah mengunci kamera wajah di atas, kotak gameplay kuning memilih area fokus di bawah, preview 9:16 tampil real-time, dan subtitle karaoke duduk rapi di garis sambungannya. Motion Graphics otomatis dikunci di layout ini supaya tidak menutupi layar. Cocok untuk clipping livestream YouTube/Twitch dan konten reaction.
+
+![Game Lock](podclipx-game-lock.gif)
+
 - **66 template Visual Beat + 19 Style Packs** — galeri motion dengan live preview, generator motion AI tanpa GPU berat, dan Text Behind Subject.
 - **7 toggle VFX** — Zoom Punch, Camera Shake, Flash Hook, Film Grain, Vignette, Chromatic, Bloom.
 - **Sounds drawer** — browse, preview, dan pasang SFX langsung di track-nya, dengan ducking musik otomatis saat pembicara bicara.
@@ -110,6 +115,11 @@ PodclipX Studio turns long podcasts and videos into vertical 9:16 clips ready fo
 - **5-track NLE timeline** — Captions, Motion, Video, Audio, SFX, expanding to Motion 1–3 and Audio 2. After Effects-style keyframes with F9 Easy Ease, frame-accurate timecode, 10 active toolbar tools.
 - **Talking-Head Clean Cut mode** — for solo recordings: silence and failed takes are removed automatically, with face-tracking punch-in zoom and B-Roll overlays.
 - **AI Clipper** — the successor to Podcast Clipper: Viral Clips, Compile Mode, local Auto-Highlight without an LLM, Captions-Only, and Game Lock.
+
+**Game Lock** — a layout built for 16:9 livestreams and gaming, turned into vertical 9:16 clips without cutting off the streamer's face or the gameplay. The red facecam box locks the webcam on top, the yellow gameplay box picks the focus area below, the 9:16 preview updates in real time, and karaoke subtitles sit neatly on the seam. Motion Graphics locks itself off in this layout so it never covers the screen. Made for clipping YouTube/Twitch livestreams and reaction content.
+
+![Game Lock](podclipx-game-lock.gif)
+
 - **66 Visual Beat templates + 19 Style Packs** — a motion gallery with live preview, an AI motion generator that needs no heavy GPU, and Text Behind Subject.
 - **7 VFX toggles** — Zoom Punch, Camera Shake, Flash Hook, Film Grain, Vignette, Chromatic, Bloom.
 - **Sounds drawer** — browse, preview, and place SFX on their own track, with automatic music ducking while someone speaks.
