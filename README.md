@@ -1,6 +1,6 @@
 # PodclipX Studio — Official Releases
 
-[![Bahasa Indonesia](https://img.shields.io/badge/Bahasa-Indonesia-DC2626?style=for-the-badge)](#bahasa-indonesia) [![English](https://img.shields.io/badge/Language-English-1f2937?style=for-the-badge)](#english)
+[![Bahasa Indonesia](https://img.shields.io/badge/Bahasa-Indonesia-DC2626?style=for-the-badge)](#bahasa-indonesia) [![English](https://img.shields.io/badge/Language-English-1f2937?style=for-the-badge)](#english) [![Tutorial Pasang BYOK](https://img.shields.io/badge/Tutorial-Pasang%20BYOK-f59e0b?style=for-the-badge)](#tutorial-pasang-byok-google-gemini-gratis)
 
 ![PodclipX Studio Demo](podclipx-studio-demo.gif)
 
