@@ -2,7 +2,7 @@
 
 [Bahasa Indonesia](#bahasa-indonesia) · [English](#english)
 
-![PodclipX Studio Demo](podclipx-studio-demo.gif)
+![PodclipX Studio Demo](podclipx-studio-demo-v050.gif)
 
 [![Buy Me a Coffee](https://img.shields.io/badge/SUPPORT%20ME%20&%20DONATE-VIRALIN-f59e0b?style=for-the-badge)](https://viralin.cc/podclipx) [![Support on Ko-fi](https://img.shields.io/badge/SUPPORT%20ME%20&%20DONATE-KO--FI-ff5e5b?style=for-the-badge)](https://ko-fi.com/arcie94)
 
