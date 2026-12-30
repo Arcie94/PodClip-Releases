@@ -2,7 +2,7 @@
 
 [![Bahasa Indonesia](https://img.shields.io/badge/Bahasa-Indonesia-DC2626?style=for-the-badge)](#bahasa-indonesia) [![English](https://img.shields.io/badge/Language-English-1f2937?style=for-the-badge)](#english) [![Tutorial Pasang BYOK](https://img.shields.io/badge/Tutorial-Pasang%20BYOK-f59e0b?style=for-the-badge)](#tutorial-pasang-byok-google-gemini-gratis)
 
-![PodclipX Studio Demo](podclipx-studio-demo.gif)
+![PodclipX Studio Demo](podclipx-studio-demo-v050.gif)
 
 [![Buy Me a Coffee](https://img.shields.io/badge/SUPPORT%20ME%20&%20DONATE-VIRALIN-f59e0b?style=for-the-badge)](https://viralin.cc/podclipx) [![Support on Ko-fi](https://img.shields.io/badge/SUPPORT%20ME%20&%20DONATE-KO--FI-ff5e5b?style=for-the-badge)](https://ko-fi.com/arcie94)
 
