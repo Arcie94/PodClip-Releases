@@ -79,6 +79,33 @@ Catatan penyimpanan: file sumber hasil unduhan YouTube disimpan untuk 3 proyek t
 **Export NLE: dari PodclipX langsung jadi timeline Premiere**
 
 ![Export NLE](podclipx-export-nle.gif)
+
+<details>
+<summary><b>Panduan import ke Premiere / Resolve / Final Cut</b></summary>
+
+Setelah **Export → Export NLE (Premiere / DaVinci)**, buka folder Output proyekmu. Isinya: `<nama>_Premiere.xml` untuk Premiere Pro, `<nama>.fcpxml` untuk DaVinci Resolve & Final Cut Pro, `<nama>.srt` (gabungan) dan `#01 ... .srt` (per klip) untuk subtitle, serta folder `motion_assets` berisi overlay transparan, B-Roll, SFX, dan music bed. Jangan pindahkan atau hapus folder `motion_assets` dan file sumber sebelum selesai edit, supaya media tidak menjadi Media Offline.
+
+**Adobe Premiere Pro**
+
+1. Buat/buka Project, tekan `Ctrl + I`, pilih `<nama>_Premiere.xml`.
+2. Klik dua kali Sequence yang masuk di panel Project. Timeline langsung terisi: V1 + A1/A2 video & audio utama (sudah cover-fill 9:16 + marker judul/skor), V2–V4+ motion transparan & B-Roll, A3–A5+ SFX dan music bed.
+3. Subtitle: `Ctrl + I`, pilih `<nama>.srt`, seret ke track Captions mulai dari `00:00:00:00`.
+
+**DaVinci Resolve**
+
+1. Buka Project, masuk halaman Edit, pilih `File → Import → Timeline...` (`Ctrl + Shift + I`), pilih `<nama>.fcpxml`.
+2. Di jendela Load XML biarkan default (centang Automatically import source clips into media pool), klik OK. Timeline multi-track terbentuk dengan framing penuh.
+3. Subtitle: seret `<nama>.srt` ke Media Pool, lalu ke track Subtitle mulai dari awal timeline.
+
+**Final Cut Pro (macOS)**
+
+1. Pilih Library tujuan, `File → Import → XML...`, pilih `<nama>.fcpxml`. Kalau proyek dipindah dari Windows ke Mac, salin juga folder `motion_assets` dan video sumbernya, lalu `File → Relink Files → Original Media` bila diminta.
+2. Klik dua kali Project di Event untuk membuka timeline-nya.
+3. Subtitle: `File → Import → Captions...`, pilih `<nama>.srt`.
+
+**Tips:** kalau muncul Media Offline karena folder proyek dipindah, pilih Locate / Relink dan arahkan ke folder proyek atau `motion_assets`. Premiere/Resolve akan menyambungkan sisa file lainnya otomatis.
+
+</details>
 - **Dwibahasa penuh** — Bahasa Indonesia dan English, bisa diganti kapan saja di Settings → Appearance → Language.
 
 ### Minimum Requirement
@@ -201,6 +228,33 @@ Storage note: downloaded YouTube source files are kept for the 3 most recent pro
 **NLE export: from PodclipX straight into a Premiere timeline**
 
 ![NLE export](podclipx-export-nle.gif)
+
+<details>
+<summary><b>Import guide for Premiere / Resolve / Final Cut</b></summary>
+
+After **Export → Export NLE (Premiere / DaVinci)**, open your project's Output folder. Inside: `<name>_Premiere.xml` for Premiere Pro, `<name>.fcpxml` for DaVinci Resolve & Final Cut Pro, `<name>.srt` (combined) and `#01 ... .srt` (per clip) for subtitles, and a `motion_assets` folder with transparent overlays, B-Roll, SFX, and the music bed. Do not move or delete the `motion_assets` folder or the source file before you finish editing, so nothing turns into Media Offline.
+
+**Adobe Premiere Pro**
+
+1. Create/open a Project, press `Ctrl + I`, choose `<name>_Premiere.xml`.
+2. Double-click the imported Sequence in the Project panel. The timeline comes filled: V1 + A1/A2 main video & audio (already cover-filled to 9:16 + title/score markers), V2–V4+ transparent motion & B-Roll, A3–A5+ SFX and music bed.
+3. Subtitles: `Ctrl + I`, choose `<name>.srt`, drag it onto the Captions track starting at `00:00:00:00`.
+
+**DaVinci Resolve**
+
+1. Open a Project, go to the Edit page, choose `File → Import → Timeline...` (`Ctrl + Shift + I`), pick `<name>.fcpxml`.
+2. In the Load XML dialog keep the defaults (Automatically import source clips into media pool checked) and click OK. The multi-track timeline is built with full framing.
+3. Subtitles: drag `<name>.srt` into the Media Pool, then onto the Subtitle track from the start of the timeline.
+
+**Final Cut Pro (macOS)**
+
+1. Pick the target Library, `File → Import → XML...`, choose `<name>.fcpxml`. If the project moved from Windows to a Mac, copy the `motion_assets` folder and source video too, then use `File → Relink Files → Original Media` if asked.
+2. Double-click the Project in the Event to open its timeline.
+3. Subtitles: `File → Import → Captions...`, choose `<name>.srt`.
+
+**Tip:** if Media Offline appears because the project folder moved, choose Locate / Relink and point it at the project folder or `motion_assets`. Premiere/Resolve will reconnect the remaining files automatically.
+
+</details>
 - **Fully bilingual** — English and Bahasa Indonesia, switchable anytime in Settings → Appearance → Language.
 
 ### Minimum Requirements
