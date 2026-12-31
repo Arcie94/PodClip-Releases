@@ -41,6 +41,19 @@ PodclipX Studio mengubah video panjang jadi klip vertikal 9:16 siap TikTok, Reel
 
 ![Dua Mode](podclipx-dua-mode-focus.gif)
 
+### AI Moment Focus, Arahkan AI atau Kunci Menitnya Sendiri
+
+Kolom **AI moment focus** di panel kanan adalah cara mengarahkan AI memilih bagian video mana yang dipotong, bukan membiarkannya memilih umum dari seluruh video. Dua cara pakai:
+
+- **Fokus topik (teks bebas)** — tulis misalnya `momen paling lucu`, `bahas strategi jualan`, atau `debat paling panas`. AI memprioritaskan klip yang membahas topik atau nuansa itu. Cocok saat kamu tahu topiknya, tapi tidak tahu di menit berapa. Cara ini memakai API key LLM aktif (Groq, Gemini, OpenAI, atau OpenRouter).
+- **Fokus timestamp (potong presisi)** — tulis rentang waktunya, misalnya `06:59-07:10, 08:06-09:30` atau format jam `01:03:22 - 01:08:00, 00:36:50 - 00:38:46`. PodclipX melewati pencarian viral otomatis dan langsung memotong tepat di rentang itu, lengkap dengan auto-framing, subtitle karaoke, dan judul hook. Urutan klip mengikuti urutan yang kamu tulis, tidak harus urut waktu. Compile (Merge 1 Clip) OFF menghasilkan klip terpisah, ON menggabungkannya jadi satu klip kompilasi.
+
+Dibiarkan kosong, AI mencari momen paling viral secara umum seperti biasa. AI Moment Focus termasuk paket Studio Pro.
+
+**AI Moment Focus: dua rentang timestamp dikunci jadi dua klip**
+
+![AI Moment Focus](podclipx-ai-moment-focus.gif)
+
 ### Yang Baru di v0.5.0
 
 - **Studio 3 kolom non-destruktif** — hasil klip tetap bisa diedit setelah export maupun saat dibuka lagi dari Library. Ubah subtitle, ganti motion, atur efek, lalu export ulang tanpa analisa ulang.
@@ -203,6 +216,19 @@ PodclipX Studio turns long videos into vertical 9:16 clips ready for TikTok, Ree
 **Switch from AI Clipper to Talking-Head in one click**
 
 ![Two Modes](podclipx-dua-mode-focus.gif)
+
+### AI Moment Focus, Steer the AI or Lock the Minutes Yourself
+
+The **AI moment focus** field in the right panel steers which part of the video the AI cuts, instead of letting it pick generally from the whole video. Two ways to use it:
+
+- **Topic focus (free text)** — type something like `funniest moment`, `talks about sales strategy`, or `the heated debate`. The AI prioritizes clips covering that topic or mood. Best when you know the topic but not the minute. This mode uses an active LLM API key (Groq, Gemini, OpenAI, or OpenRouter).
+- **Timestamp focus (precise cuts)** — type the time ranges, for example `06:59-07:10, 08:06-09:30` or the hour format `01:03:22 - 01:08:00, 00:36:50 - 00:38:46`. PodclipX skips the automatic viral search and cuts exactly at those ranges, with auto-framing, karaoke subtitles, and a hook title. Clip order follows the order you write, not chronological order. Compile (Merge 1 Clip) OFF produces separate clips, ON merges them into one compilation clip.
+
+Left empty, the AI searches for the most viral moments generally, as usual. AI Moment Focus is part of Studio Pro.
+
+**AI Moment Focus: two timestamp ranges locked into two clips**
+
+![AI Moment Focus](podclipx-ai-moment-focus.gif)
 
 ### What's New in v0.5.0
 
