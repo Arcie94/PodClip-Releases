@@ -64,6 +64,8 @@ PodclipX Studio mengubah podcast dan video panjang jadi klip vertikal 9:16 siap 
 
 Karena video sumber tetap utuh non-destruktif, titik potong masih bisa di-trim/extend, motion dan B-Roll bisa digeser atau dihapus per track, dan color grading serta mixing audio lanjutan bebas dilakukan di Premiere / Resolve.
 
+Catatan penyimpanan: file sumber hasil unduhan YouTube disimpan untuk 3 proyek terbaru agar kamu masih bisa edit ulang dan export lagi tanpa mengunduh ulang; sumber proyek yang lebih lama dibersihkan otomatis saat ada job baru selesai atau aplikasi dibuka ulang. Hasil render dan export di folder Output tidak ikut terhapus. Jadi lakukan Export NLE selagi proyekmu masih termasuk 3 terbaru.
+
 ![Export NLE](podclipx-export-nle.gif)
 - **Dwibahasa penuh** — Bahasa Indonesia dan English, bisa diganti kapan saja di Settings → Appearance → Language.
 
@@ -171,6 +173,8 @@ PodclipX Studio turns long podcasts and videos into vertical 9:16 clips ready fo
 - **`motion_assets` folder** — every asset the XML references comes along, so nothing shows up as Media Offline.
 
 Because the source video stays intact and non-destructive, cut points can still be trimmed/extended, motion and B-Roll can be moved or removed per track, and color grading and further audio mixing are free to do in Premiere / Resolve.
+
+Storage note: downloaded YouTube source files are kept for the 3 most recent projects so you can re-edit and export again without re-downloading; older project sources are cleaned up automatically when a new job finishes or the app restarts. Rendered and exported files in the Output folder are never deleted. So run your NLE export while your project is still among the 3 most recent.
 
 ![NLE export](podclipx-export-nle.gif)
 - **Fully bilingual** — English and Bahasa Indonesia, switchable anytime in Settings → Appearance → Language.
