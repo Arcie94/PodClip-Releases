@@ -37,6 +37,10 @@ PodclipX Studio mengubah video panjang jadi klip vertikal 9:16 siap TikTok, Reel
 | Punya video panjang, ingin AI mencarikan potongan viralnya | **AI Clipper** |
 | Baru rekaman ngomong di depan kamera, ingin buang jeda/salah ucap + motion graphics | **Talking-Head** |
 
+**Ganti mode AI Clipper ke Talking-Head dalam satu klik**
+
+![Dua Mode](podclipx-dua-mode-focus.gif)
+
 ### Yang Baru di v0.5.0
 
 - **Studio 3 kolom non-destruktif** — hasil klip tetap bisa diedit setelah export maupun saat dibuka lagi dari Library. Ubah subtitle, ganti motion, atur efek, lalu export ulang tanpa analisa ulang.
@@ -195,6 +199,10 @@ PodclipX Studio turns long videos into vertical 9:16 clips ready for TikTok, Ree
 | --- | --- |
 | A long video, and you want the AI to find its viral cuts | **AI Clipper** |
 | A fresh talking-to-camera recording, and you want silence/mistakes gone plus motion graphics | **Talking-Head** |
+
+**Switch from AI Clipper to Talking-Head in one click**
+
+![Two Modes](podclipx-dua-mode-focus.gif)
 
 ### What's New in v0.5.0
 
