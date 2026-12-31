@@ -54,6 +54,17 @@ PodclipX Studio mengubah podcast dan video panjang jadi klip vertikal 9:16 siap 
 ![Caption style diganti live](podclipx-caption-edit.gif)
 
 - **Export multi-format** — MP4 (NVENC/CPU), subtitle SRT, audio MP3 320 kbps, dan proyek multi-track untuk Adobe Premiere Pro serta DaVinci Resolve.
+
+**Export NLE ke Premiere / Resolve / Final Cut** — bukan video jadi yang semua layernya sudah menyatu, tapi proyek multi-track mentah yang langsung bisa diedit lanjutan di software profesional, tanpa memotong ulang dari nol. AI PodclipX mengerjakan 80% kerja berat (transkrip, seleksi momen/Clean Cut, motion graphics, penempatan SFX & subtitle), lalu Export NLE menyerahkan 20% finishing kreatif ke timeline kamu dalam 1 klik:
+
+- **Premiere XML** — V1 + A1/A2 potongan klip lengkap dengan marker judul & skor viral dan scale fill otomatis (sumber 16:9 langsung penuh di sequence 9:16), V2–V4+ overlay motion transparan ProRes 4444 ber-alpha & B-Roll, A3–A5+ SFX dan music bed sebagai WAV terpisah siap di-mix ulang.
+- **FCPXML** — untuk DaVinci Resolve & Final Cut Pro, lengkap dengan connected lanes.
+- **SRT per klip** — subtitle siap import ke track Captions.
+- **Folder `motion_assets`** — semua aset yang dirujuk XML ikut terbawa, tidak ada Media Offline.
+
+Karena video sumber tetap utuh non-destruktif, titik potong masih bisa di-trim/extend, motion dan B-Roll bisa digeser atau dihapus per track, dan color grading serta mixing audio lanjutan bebas dilakukan di Premiere / Resolve.
+
+![Export NLE](podclipx-export-nle.gif)
 - **Dwibahasa penuh** — Bahasa Indonesia dan English, bisa diganti kapan saja di Settings → Appearance → Language.
 
 ### Minimum Requirement
@@ -151,6 +162,17 @@ PodclipX Studio turns long podcasts and videos into vertical 9:16 clips ready fo
 ![Caption style diganti live](podclipx-caption-edit.gif)
 
 - **Multi-format export** — MP4 (NVENC/CPU), SRT subtitles, 320 kbps MP3 audio, and multi-track projects for Adobe Premiere Pro and DaVinci Resolve.
+
+**NLE export to Premiere / Resolve / Final Cut** — not a finished video with every layer baked in, but a raw multi-track project you can keep editing in professional software, with no re-cutting from scratch. PodclipX AI does 80% of the heavy lifting (transcription, moment selection/Clean Cut, motion graphics, SFX & subtitle placement), then NLE export hands the final 20% of creative finishing to your timeline in one click:
+
+- **Premiere XML** — V1 + A1/A2 clip cuts with title & viral-score markers and automatic scale fill (a 16:9 source fills a 9:16 sequence instantly), V2–V4+ transparent ProRes 4444 alpha motion overlays & B-Roll, A3–A5+ SFX and music bed as separate WAV files ready to re-mix.
+- **FCPXML** — for DaVinci Resolve & Final Cut Pro, with connected lanes.
+- **Per-clip SRT** — subtitles ready to import into a Captions track.
+- **`motion_assets` folder** — every asset the XML references comes along, so nothing shows up as Media Offline.
+
+Because the source video stays intact and non-destructive, cut points can still be trimmed/extended, motion and B-Roll can be moved or removed per track, and color grading and further audio mixing are free to do in Premiere / Resolve.
+
+![NLE export](podclipx-export-nle.gif)
 - **Fully bilingual** — English and Bahasa Indonesia, switchable anytime in Settings → Appearance → Language.
 
 ### Minimum Requirements
