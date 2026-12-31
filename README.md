@@ -2,6 +2,8 @@
 
 [![Bahasa Indonesia](https://img.shields.io/badge/Bahasa-Indonesia-DC2626?style=for-the-badge)](#bahasa-indonesia) [![English](https://img.shields.io/badge/Language-English-1f2937?style=for-the-badge)](#english) [![Tutorial Pasang BYOK](https://img.shields.io/badge/Tutorial-Pasang%20BYOK-f59e0b?style=for-the-badge)](#tutorial-pasang-byok-google-gemini-gratis)
 
+**PodclipX Studio: caption, preview 9:16, dan timeline 5 track**
+
 ![PodclipX Studio Demo](podclipx-studio-demo-v050.gif)
 
 [![Buy Me a Coffee](https://img.shields.io/badge/SUPPORT%20ME%20&%20DONATE-VIRALIN-f59e0b?style=for-the-badge)](https://viralin.cc/podclipx) [![Support on Ko-fi](https://img.shields.io/badge/SUPPORT%20ME%20&%20DONATE-KO--FI-ff5e5b?style=for-the-badge)](https://ko-fi.com/arcie94)
@@ -31,6 +33,8 @@ PodclipX Studio mengubah podcast dan video panjang jadi klip vertikal 9:16 siap 
 
 **AUTO-EXPORT** — jalur sat-set: nyalakan toggle-nya, tombol berubah jadi PROCESS CLIPS (AI), dan PodclipX menganalisis lalu langsung render tanpa berhenti di preview. Draft-nya tetap bisa dibuka dan diedit lagi setelahnya.
 
+**AUTO-EXPORT: analisa dan render langsung, draft tetap bisa diedit**
+
 ![AUTO-EXPORT](podclipx-auto-export.gif)
 
 - **Timeline NLE 5 track** — Captions, Motion, Video, Audio, SFX, bisa meluas jadi Motion 1–3 dan Audio 2. Keyframe ala After Effects dengan F9 Easy Ease, timecode presisi per frame, 10 tombol toolbar aktif.
@@ -39,17 +43,23 @@ PodclipX Studio mengubah podcast dan video panjang jadi klip vertikal 9:16 siap 
 
 **Game Lock** — layout khusus livestream dan gaming 16:9 jadi klip vertikal 9:16 tanpa memotong wajah streamer maupun aksi game. Kotak facecam merah mengunci kamera wajah di atas, kotak gameplay kuning memilih area fokus di bawah, preview 9:16 tampil real-time, dan subtitle karaoke duduk rapi di garis sambungannya. Motion Graphics otomatis dikunci di layout ini supaya tidak menutupi layar. Cocok untuk clipping livestream YouTube/Twitch dan konten reaction.
 
+**Game Lock: facecam dan gameplay 16:9 dikunci jadi klip 9:16**
+
 ![Game Lock](podclipx-game-lock.gif)
 
 - **66 template Visual Beat + 19 Style Packs** — galeri motion dengan live preview, generator motion AI tanpa GPU berat, dan Text Behind Subject.
 
 **Galeri Templates 1-klik** — pilih satu Style Pack dan seluruh rasa visual klip berubah sekaligus: gaya caption, tema dan palet motion, preset VFX, transisi, sampai audio. Ada kategori, pencarian, favorit, tombol Undo Gaya Terakhir kalau kurang cocok, dan ekspor/impor resep gaya sebagai file JSON untuk dibagikan.
 
+**Galeri Templates: ganti seluruh gaya visual dalam 1 klik**
+
 ![Galeri Templates](podclipx-templates.gif)
 
 - **7 toggle VFX** — Zoom Punch, Camera Shake, Flash Hook, Film Grain, Vignette, Chromatic, Bloom.
 - **Sounds drawer** — browse, preview, dan pasang SFX langsung di track-nya, dengan ducking musik otomatis saat pembicara bicara.
 - **5-point quality check + Auto-Fix** — jeda, audio -14 LUFS, caption, visual, dan wajah dicek otomatis sebelum export.
+
+**Gaya caption diganti live di draft**
 
 ![Caption style diganti live](podclipx-caption-edit.gif)
 
@@ -65,6 +75,8 @@ PodclipX Studio mengubah podcast dan video panjang jadi klip vertikal 9:16 siap 
 Karena video sumber tetap utuh non-destruktif, titik potong masih bisa di-trim/extend, motion dan B-Roll bisa digeser atau dihapus per track, dan color grading serta mixing audio lanjutan bebas dilakukan di Premiere / Resolve.
 
 Catatan penyimpanan: file sumber hasil unduhan YouTube disimpan untuk 3 proyek terbaru agar kamu masih bisa edit ulang dan export lagi tanpa mengunduh ulang; sumber proyek yang lebih lama dibersihkan otomatis saat ada job baru selesai atau aplikasi dibuka ulang. Hasil render dan export di folder Output tidak ikut terhapus. Jadi lakukan Export NLE selagi proyekmu masih termasuk 3 terbaru.
+
+**Export NLE: dari PodclipX langsung jadi timeline Premiere**
 
 ![Export NLE](podclipx-export-nle.gif)
 - **Dwibahasa penuh** — Bahasa Indonesia dan English, bisa diganti kapan saja di Settings → Appearance → Language.
@@ -100,6 +112,8 @@ Catatan SmartScreen: installer belum ditandatangani, jadi Windows mungkin menamp
 3. Buka PodclipX Studio. Pengguna baru: di layar onboarding pilih **Pakai Bantuan AI (Lebih Akurat) → Hubungkan AI Gratis**. Pengguna lama: klik **SETTINGS** di kanan atas.
 4. Di **Provider Preset**, pilih **Google Gemini (Gratis · 2.5 Flash)**. Endpoint dan model terisi otomatis, tidak perlu diubah.
 5. Tempel API key di kolom **API Key**, klik **Check Endpoint**, tunggu sampai berhasil, lalu klik **Save Changes**.
+
+**Pasang API key Gemini gratis di Settings**
 
 ![Setting BYOK Google Gemini](podclipx-byok-gemini.gif)
 
@@ -141,6 +155,8 @@ PodclipX Studio turns long podcasts and videos into vertical 9:16 clips ready fo
 
 **AUTO-EXPORT** — the fast lane: flip the toggle, the button becomes PROCESS CLIPS (AI), and PodclipX analyzes then renders straight away without stopping at preview. The draft stays editable afterwards.
 
+**AUTO-EXPORT: analyze and render in one go, the draft stays editable**
+
 ![AUTO-EXPORT](podclipx-auto-export.gif)
 
 - **5-track NLE timeline** — Captions, Motion, Video, Audio, SFX, expanding to Motion 1–3 and Audio 2. After Effects-style keyframes with F9 Easy Ease, frame-accurate timecode, 10 active toolbar tools.
@@ -149,17 +165,23 @@ PodclipX Studio turns long podcasts and videos into vertical 9:16 clips ready fo
 
 **Game Lock** — a layout built for 16:9 livestreams and gaming, turned into vertical 9:16 clips without cutting off the streamer's face or the gameplay. The red facecam box locks the webcam on top, the yellow gameplay box picks the focus area below, the 9:16 preview updates in real time, and karaoke subtitles sit neatly on the seam. Motion Graphics locks itself off in this layout so it never covers the screen. Made for clipping YouTube/Twitch livestreams and reaction content.
 
+**Game Lock: 16:9 facecam and gameplay locked into a 9:16 clip**
+
 ![Game Lock](podclipx-game-lock.gif)
 
 - **66 Visual Beat templates + 19 Style Packs** — a motion gallery with live preview, an AI motion generator that needs no heavy GPU, and Text Behind Subject.
 
 **1-click Templates gallery** — pick one Style Pack and the whole visual feel of the clip changes at once: caption style, motion theme and palette, VFX presets, transitions, even audio. Categories, search, favorites, an Undo Last Style button if it does not fit, and style recipe export/import as JSON to share.
 
+**Templates gallery: change the whole visual style in one click**
+
 ![Templates gallery](podclipx-templates.gif)
 
 - **7 VFX toggles** — Zoom Punch, Camera Shake, Flash Hook, Film Grain, Vignette, Chromatic, Bloom.
 - **Sounds drawer** — browse, preview, and place SFX on their own track, with automatic music ducking while someone speaks.
 - **5-point quality check + Auto-Fix** — pauses, -14 LUFS audio, captions, visuals, and face checked automatically before export.
+
+**Caption style changed live in the draft**
 
 ![Caption style diganti live](podclipx-caption-edit.gif)
 
@@ -175,6 +197,8 @@ PodclipX Studio turns long podcasts and videos into vertical 9:16 clips ready fo
 Because the source video stays intact and non-destructive, cut points can still be trimmed/extended, motion and B-Roll can be moved or removed per track, and color grading and further audio mixing are free to do in Premiere / Resolve.
 
 Storage note: downloaded YouTube source files are kept for the 3 most recent projects so you can re-edit and export again without re-downloading; older project sources are cleaned up automatically when a new job finishes or the app restarts. Rendered and exported files in the Output folder are never deleted. So run your NLE export while your project is still among the 3 most recent.
+
+**NLE export: from PodclipX straight into a Premiere timeline**
 
 ![NLE export](podclipx-export-nle.gif)
 - **Fully bilingual** — English and Bahasa Indonesia, switchable anytime in Settings → Appearance → Language.
@@ -210,6 +234,8 @@ SmartScreen note: the installer is unsigned, so Windows may warn you. Click **Mo
 3. Open PodclipX Studio. New users: on the onboarding screen pick **Use AI Assist (More Accurate) → Connect Free AI**. Existing users: click **SETTINGS** at the top right.
 4. Under **Provider Preset**, choose **Google Gemini (Free · 2.5 Flash)**. The endpoint and model fill in automatically, nothing to change.
 5. Paste the API key into the **API Key** field, click **Check Endpoint**, wait for success, then click **Save Changes**.
+
+**Set up a free Gemini API key in Settings**
 
 ![Setting BYOK Google Gemini](podclipx-byok-gemini.gif)
 
