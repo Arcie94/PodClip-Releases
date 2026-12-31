@@ -25,7 +25,17 @@ Kalau aplikasinya benar-benar berguna, kasih **stars** di repo ini ya. Itu sanga
 
 ## Bahasa Indonesia
 
-PodclipX Studio mengubah podcast dan video panjang jadi klip vertikal 9:16 siap TikTok, Reels, dan Shorts. AI memilih momen terbaiknya, lalu kamu yang memolesnya di timeline 5 track seperti editor sungguhan. Render berjalan lokal di PC kamu, jadi mau render seratus kali pun tidak ada token yang kebakar. AI hanya dipakai untuk memilih momen dan menulis caption, itu pun bisa memakai API key gratisan atau model lokal.
+PodclipX Studio mengubah video panjang jadi klip vertikal 9:16 siap TikTok, Reels, dan Shorts, dan merapikan rekaman ngomong sendiri jadi video utuh bergaya editor profesional. AI memilih momen terbaiknya, lalu kamu yang memolesnya di timeline 5 track seperti editor sungguhan. Render berjalan lokal di PC kamu, jadi mau render seratus kali pun tidak ada token yang kebakar. AI hanya dipakai untuk memilih momen dan menulis caption, itu pun bisa memakai API key gratisan atau model lokal.
+
+### Dua Mode Utama, Pilih Sesuai Videomu
+
+- **AI Clipper**, untuk video panjang: podcast, interview, livestream, gaming. AI menganalisis transkrip, energi audio, dan heatmap YouTube untuk memilih Top 2/3/5/Auto klip terbaik lengkap dengan skor viralnya. Ada Viral Clips, Compile Mode, Auto-Highlight lokal tanpa API key, Captions-Only, Game Lock, dan framing split 2 pembicara.
+- **Talking-Head Clean Cut**, untuk rekaman ngomong sendiri 1-10 menit. Jeda hening dan take gagal dibuang otomatis, ada auto punch-in zoom mengikuti wajah, opsi kartu 16:9, dan langsung terintegrasi motion graphics, B-Roll, SFX, dan music bed. Potongan yang mau dikembalikan tinggal Restore Take.
+
+| Kebutuhanmu | Pilih mode |
+| --- | --- |
+| Punya video panjang, ingin AI mencarikan potongan viralnya | **AI Clipper** |
+| Baru rekaman ngomong di depan kamera, ingin buang jeda/salah ucap + motion graphics | **Talking-Head** |
 
 ### Yang Baru di v0.5.0
 
@@ -174,7 +184,17 @@ Ada bug atau saran? Buka Issue di repo ini, atau kabari saya di Threads [@teddya
 
 ## English
 
-PodclipX Studio turns long podcasts and videos into vertical 9:16 clips ready for TikTok, Reels, and Shorts. The AI picks the best moments, then you polish them on a 5-track timeline like a real editor. Rendering runs locally on your PC, so rendering a hundred times burns no tokens. The AI is only used to pick moments and write captions, and even that can run on a free API key or a local model.
+PodclipX Studio turns long videos into vertical 9:16 clips ready for TikTok, Reels, and Shorts, and tidies solo talking recordings into finished videos with a professional editor's touch. The AI picks the best moments, then you polish them on a 5-track timeline like a real editor. Rendering runs locally on your PC, so rendering a hundred times burns no tokens. The AI is only used to pick moments and write captions, and even that can run on a free API key or a local model.
+
+### Two Main Modes, Pick by Your Video
+
+- **AI Clipper**, for long videos: podcasts, interviews, livestreams, gaming. The AI analyzes the transcript, audio energy, and YouTube heatmap to pick the Top 2/3/5/Auto best clips, complete with viral scores. Includes Viral Clips, Compile Mode, local Auto-Highlight without an API key, Captions-Only, Game Lock, and split framing for 2 speakers.
+- **Talking-Head Clean Cut**, for solo recordings of 1-10 minutes. Silence and failed takes are removed automatically, with face-tracking punch-in zoom, an optional 16:9 card, and motion graphics, B-Roll, SFX, and a music bed built right in. Any cut you want back is one Restore Take away.
+
+| What you have | Pick this mode |
+| --- | --- |
+| A long video, and you want the AI to find its viral cuts | **AI Clipper** |
+| A fresh talking-to-camera recording, and you want silence/mistakes gone plus motion graphics | **Talking-Head** |
 
 ### What's New in v0.5.0
 
